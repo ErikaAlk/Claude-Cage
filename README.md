@@ -20,6 +20,8 @@
 
 > 这是 ErikaAlk 的个人改版，默认分支为 `personal`。修改范围和开发入口见[个人改版维护](docs/personal-fork.md)。
 
+[个人版更新记录](CHANGELOG.md)
+
 ## 设计理念
 
 1. **Claude 本身是安全的，但它的运行外壳（harness）及相关程序不是**——包括 Claude Code、Claude Desktop，以及浏览器里接触到的邮件、网页与环境信号。
